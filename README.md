@@ -8,6 +8,7 @@ A full-stack task-based reward platform similar to airdrop farming sites.
 - User registration and login with JWT
 - Dashboard with balance and activity
 - Referral system with rewards
+- **X (Twitter) Tasks**: Social media tasks including follow, like, retweet, and post actions
 - Task submission with admin approval
 - Rewards and transaction history
 - Withdrawal requests to connected wallet (simulated USDT)
@@ -70,6 +71,17 @@ docker run -d -p 27017:27017 --name mongodb mongo:latest
 - **Wallet Balance**: View your ETH balance in the dashboard
 - **Secure Withdrawals**: Withdrawals use your connected wallet address
 - **Network Detection**: Shows current network with Base network recommendations
+
+## X (Twitter) Tasks
+
+The platform includes various X (Twitter) related tasks that users can complete for rewards:
+
+- **Follow Tasks**: Follow official accounts like @DropVerse, @Coinbase, @base
+- **Like Tasks**: Like announcement tweets and promotional content
+- **Retweet Tasks**: Retweet promotional tweets and ecosystem updates
+- **Post Tasks**: Create original tweets mentioning the platform or ecosystem
+
+All tasks require admin approval for reward distribution.
 
 ## Deployment
 
